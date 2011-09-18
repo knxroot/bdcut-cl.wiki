@@ -1,4 +1,4 @@
-`Version 0.1.0 <https://github.com/knxroot/BDCUT_CL/compare/v0.1...v0.2>`_. (Septiembre 18, 2011)
+`Version 0.2 <https://github.com/knxroot/BDCUT_CL/compare/v0.1...v0.2>`_. (Septiembre 18, 2011)
 Si migraste desde la versión 0.1(primera versión publicada) a  la versión 0.2 puedes revisar en la tabla siguiente cuales fueron los cambios que se realizaron:
 
 +-------------+--------------+
