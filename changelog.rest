@@ -1,0 +1,28 @@
+`Version 0.1.0 <https://github.com/knxroot/BDCUT_CL/compare/v0.1...v0.2>`_. (Septiembre 18, 2011)
+Si migraste desde la versión 0.1(primera versión publicada) a  la versión 0.2 puedes revisar en la tabla siguiente cuales fueron los cambios que se realizaron:
+
++-------------+--------------+
+|  **Antes**  |  **Ahora**   |
++-------------+--------------+
+| Paiguano    |   Paihuano   |
++-------------+--------------+
+|  Calera     |  La Calera   |
++-------------+--------------+
+|  Llaillay   |  Llay Llay   |
++-------------+--------------+
+|  Coihaique  |  Coyhaique   |
++-------------+--------------+
+|  Aisén      |  Aysén       |
++-------------+--------------+
+|  O’Higgins  |  O'Higgins   |
++-------------+--------------+
+
+Puedes aplicar el siguiente código SQL para actualizar tu versión implementada bajo MySQL desde la 0.1 a la 0.2:
+
+>>> UPDATE  `comunas`.`comuna` SET  `COMUNA_NOMBRE` =  'O''Higgins' WHERE  `comuna`.`COMUNA_ID` =11302;
+ UPDATE  `comunas`.`comuna` SET  `COMUNA_NOMBRE` =  'Aysén' WHERE  `comuna`.`COMUNA_ID` =11201; 
+ UPDATE `comunas`.`comuna` SET `COMUNA_NOMBRE` = 'Coyhaique' WHERE `comuna`.`COMUNA_ID` = 11101;
+ UPDATE  `comunas`.`comuna` SET  `COMUNA_NOMBRE` =  'Llay Llay' WHERE  `comuna`.`COMUNA_ID` =5703;
+ UPDATE  `comunas`.`comuna` SET  `COMUNA_NOMBRE` =  'La Calera' WHERE  `comuna`.`COMUNA_ID` =5502;
+ UPDATE  `comunas`.`comuna` SET  `COMUNA_NOMBRE` =  'Paihuano' WHERE  `comuna`.`COMUNA_ID` =4105;
+
