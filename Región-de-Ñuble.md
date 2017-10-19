@@ -13,4 +13,4 @@ https://www.leychile.cl/Navegar?idNorma=1107597&idParte=&idVersion=2018-09-06
 ![](https://camo.githubusercontent.com/0b80467887734e43c10352f4f6170a8f4b1a7764/687474703a2f2f7374617469632e6c61746572636572612e636f6d2f32303135303731312f323134393335362e6a7067)
 
 
-![](http://www.nubleregion.042.cl/FIRMA%20PRESIDENCIAL%20%20PROYECTO%20REGION/MAPA.jpg)
+![](https://siit2.bcn.cl/obtienearchivo?id=documentos/10221.1/67284/1/Imagen2_RegNuble_Provincias-W800.jpg)
